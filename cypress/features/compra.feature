@@ -11,7 +11,17 @@ Cenário: Visualizar tela de informações pessoais
     E deverá ter o campo "Sobrenome"
     E deverá ter o campo "Código postal"
 
-Cenário: Continuar sem preencher o campo "Nome"
+Cenário: Visualizar informações da compra
+    Dado que preenchi os meus dados pessoais
+    Quando eu clicar no botão "Continue"
+    Então deverá carregar a página de informações da compra
+    E deverá listar os produtos selecionados
+    E deverá ter o preço de cada produto
+    E deverá ter a forma de pagamento
+    E deverá ter as informações de envio
+    E deverá ter o preço total
+
+Cenário: Continuar sem preencher o campo "First Name"
     Dado que estou na tela de preenchimento dos meus dados pessoais
     E não preenchi o campo "Nome"
     E preenchi o campo "Sobrenome"
@@ -36,16 +46,6 @@ Cenário: Continuar sem preencher o campo "Código postal"
     Quando eu clicar no botão "Continue"
     Então deverá retornar uma mensagem de erro
         "Error: Postal Code is required"
-
-Cenário: Visualizar informações da compra
-    Dado que preenchi os meus dados pessoais
-    Quando eu clicar no botão "Continue"
-    Então deverá carregar a página de informações da compra
-    E deverá listar os produtos selecionados
-    E deverá ter o preço de cada produto
-    E deverá ter a forma de pagamento
-    E deverá ter as informações de envio
-    E deverá ter o preço total
 
 Cenário: Finalizar a compra
     Dado que estou na tela de informações da compra

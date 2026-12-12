@@ -1,7 +1,7 @@
 import { realizarLogin } from "../support/pages/fazerLogin";
 import { adicionarProdutos } from "../support/pages/adicionarProdutos";
 
-describe('listaCompra', () => {
+describe('listarCompra', () => {
     beforeEach(() => {
         cy.visit('https://www.saucedemo.com')
     })

@@ -1,0 +1,25 @@
+{
+  "camposPreenchidos": {
+    "firstName": "Schneider",
+    "lastName": "Gomes",
+    "postalCode": "31365-450"
+  },
+    "nomeVazio": {
+    "firstName": "",
+    "lastName": "Gomes",
+    "postalCode": "31365-450",
+    "mensagem": "Error: First Name is required"
+  },
+    "sobrenomeVazio": {
+    "firstName": "Schneider",
+    "lastName": "",
+    "postalCode": "31365-450",
+    "mensagem": "Error: Last Name is required"
+  },
+    "postalVazio": {
+    "firstName": "Schneider",
+    "lastName": "Gomes",
+    "postalCode": "",
+    "mensagem": "Error: Postal Code is required"
+  }
+}
